@@ -1,0 +1,173 @@
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# Gradle
+.gradle/
+build/
+
+# IntelliJ IDEA
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+
+# Eclipse
+.classpath
+.project
+.settings/
+bin/
+
+# NetBeans
+nbproject/
+nbactions.xml
+nb-configuration.xml
+
+# VS Code
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+
+# Mac
+.DS_Store
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Linux
+*~
+
+# Logs
+*.log
+logs/
+
+# Temp files
+*.tmp
+*.temp
+
+# Package Files
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# Virtual machine crash logs
+hs_err_pid*
+
+# Application Properties (puedes mantenerlos si son de ejemplo, pero no con datos reales)
+# application.properties
+# application.yml
+
+# Database files
+*.db
+*.sqlite
+
+# Docker
+docker-compose.override.yml
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# IDE specific files
+.idea/
+*.swp
+*.swo
+*~
+
+# Compiled class files
+*.class
+
+# Package files
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# Unit test reports
+TEST*.xml
+target/surefire-reports/
+target/failsafe-reports/
+target/site/
+
+# Checkstyle
+checkstyle-output.xml
+
+# JaCoCo
+*.exec
+jacoco.exec
+jacoco-it.exec
+target/jacoco*.exec
+
+# Sonar
+.sonar/
+
+# Maven wrapper (si no lo usas)
+.mvn/wrapper/maven-wrapper.properties
+
+# Spring Boot
+spring-boot-devtools.properties
+
+# Application logs
+*.log
+log/
+logs/
+
+# Temporary files
+tmp/
+temp/
+
+# IDE files
+.project
+.classpath
+.settings/
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Local configuration
+application-local.properties
+application-local.yml
+
+# Docker ignore patterns for Java
+**/target/
+**/.project
+**/.classpath
+**/.settings/
+**/.idea/
+**/*.iml
+**/*.ipr
+**/*.iws
